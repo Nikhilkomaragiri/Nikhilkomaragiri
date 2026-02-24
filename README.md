@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi👋 I'm Nikhil Komaragiri
 
-<!--
-**Nikhilkomaragiri/Nikhilkomaragiri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Software Developer  
+💻 Currently learning Python & Data Structures  
+🚀 Mission: Become job-ready in 6 months  
+📍 India  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Current Focus
+- Python Fundamentals
+- Git & GitHub
+- Data Structures & Algorithms
+- Backend Basics
+
+---
+
+## 📈 2026 Goals
+- Solve 150+ DSA problems  
+- Build 3 solid projects  
+- Land a 6–8 LPA tech role  
+
+---
+
+> “Consistency beats intensity.”
+
